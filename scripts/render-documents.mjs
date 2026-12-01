@@ -90,6 +90,8 @@ export async function renderDocuments(output, pages) {
       "CHANGELOG.md",
       "CHANGELOG-DE.md",
       "docs/README.md",
+      "docs/en/ULTRA-FUSION-EN.md",
+      "docs/de/ULTRA-FUSION-DE.md",
       "assets/README.md",
       "assets/ASSET-CATALOG.md",
       "assets/projects/README.md",

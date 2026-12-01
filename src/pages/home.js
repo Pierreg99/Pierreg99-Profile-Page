@@ -41,6 +41,11 @@ export function home({ projects, snapshot }) {
             >${icon("github")}${t("hero.source", "View GitHub")}</a
           >
         </div>
+        <div class="hero-actions">
+          <a class="button secondary" href="./command-center/index.html"
+            >Portfolio Command Center ${icon("arrow")}</a
+          >
+        </div>
         <p class="hero-footnote">
           <span class="small-line" aria-hidden="true"></span> AI
           <span>/</span> SOFTWARE <span>/</span> GAMES <span>/</span> 3D

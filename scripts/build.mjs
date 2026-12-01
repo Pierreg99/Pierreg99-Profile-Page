@@ -3,6 +3,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { build } from "esbuild";
 import { home } from "../src/pages/home.js";
+import { commandCenter } from "../src/pages/command-center.js";
 import { resources } from "../src/pages/resources.js";
 import { gallery } from "../src/pages/gallery.js";
 import { languages } from "../src/pages/languages.js";
@@ -34,6 +35,7 @@ const projects = enrichProjects(snapshot.repositories);
 const context = { projects, snapshot, summary, evaluation };
 const pages = new Map([
   ["index.html", home(context)],
+  ["command-center/index.html", commandCenter(context)],
   ["docs/index.html", resources(context)],
   ["docs/animation-gallery.html", gallery(context)],
   ["docs/public-language-dashboard.html", languages(context)],

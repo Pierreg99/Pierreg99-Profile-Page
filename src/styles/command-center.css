@@ -1,0 +1,136 @@
+.command-center {
+  display: grid;
+  gap: clamp(32px, 5vw, 72px);
+}
+
+.command-center section {
+  min-width: 0;
+}
+
+.command-center h2 {
+  margin-bottom: 20px;
+}
+
+.command-hero {
+  padding: clamp(24px, 6vw, 72px);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  background:
+    radial-gradient(ellipse at 90% 0%, #153b4d 0%, transparent 58%),
+    var(--surface);
+}
+
+.command-hero h1 {
+  font-size: clamp(2rem, 5vw, 4.5rem);
+  line-height: 1.08;
+  overflow-wrap: anywhere;
+}
+
+.command-metrics,
+.command-domains,
+.command-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 12px;
+}
+
+.command-metrics > div,
+.command-domains > div,
+.command-cards > article {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  padding: 20px;
+  overflow-wrap: anywhere;
+}
+
+.command-metrics dt,
+.command-facts dt {
+  color: var(--muted);
+}
+
+.command-metrics dd {
+  margin: 0;
+  font-family: var(--font-display);
+  color: var(--accent);
+  font-size: 2rem;
+}
+
+.command-domains > div {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 8px;
+}
+
+.command-domains meter {
+  width: 100%;
+  grid-column: 1 / -1;
+  accent-color: var(--accent);
+}
+
+.command-controls,
+.command-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.command-controls label {
+  display: grid;
+  flex: 1 1 180px;
+  min-width: 0;
+  gap: 6px;
+  color: var(--muted);
+}
+
+.command-controls input,
+.command-controls select {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  border: 1px solid var(--quiet);
+  border-radius: 8px;
+  padding: 8px 12px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+}
+
+.command-controls :focus-visible,
+.command-center a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.command-cards > article {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+}
+
+.command-facts {
+  display: grid;
+  gap: 8px;
+}
+
+.command-facts dd {
+  margin: 0;
+  font-weight: 600;
+}
+
+.command-center [hidden] {
+  display: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .command-center *,
+  .command-center *::before,
+  .command-center *::after {
+    scroll-behavior: auto;
+    transition: none;
+    animation: none;
+  }
+}

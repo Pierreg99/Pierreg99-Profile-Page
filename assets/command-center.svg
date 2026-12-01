@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="360" viewBox="0 0 680 360" role="img" aria-labelledby="title desc">
+  <title id="title">CRYO Ultra Fusion</title>
+  <desc id="desc">Command center schematic connecting discovery, comparison and evidence.</desc>
+  <rect x="1" y="1" width="678" height="358" rx="24" fill="#080e16" stroke="#43556a"/>
+  <path d="M32 100H648M32 300H648" stroke="#24303d"/>
+  <text x="32" y="48" fill="#91e5f7" font-family="monospace" font-size="18" letter-spacing="3">CRYO / ULTRA FUSION</text>
+  <text x="32" y="78" fill="#f0f5fa" font-family="sans-serif" font-size="24">Portfolio Command Center</text>
+  <g fill="#0e1621" stroke="#43556a">
+    <rect x="32" y="130" width="190" height="140" rx="12"/>
+    <rect x="245" y="130" width="190" height="140" rx="12"/>
+    <rect x="458" y="130" width="190" height="140" rx="12"/>
+  </g>
+  <g fill="none" stroke="#91e5f7" stroke-width="3" stroke-linecap="round">
+    <circle cx="127" cy="180" r="20"/><path d="M142 195l12 12M320 163v40m-15-9h30m25-31v40m-15-30h30M530 182l15 15 31-34"/>
+    <path d="M222 200h23M435 200h23"/>
+  </g>
+  <g fill="#f0f5fa" font-family="sans-serif" font-size="20" text-anchor="middle">
+    <text x="127" y="247">Discover</text><text x="340" y="247">Compare</text><text x="553" y="247">Verify</text>
+  </g>
+  <text x="32" y="330" fill="#a4b2c3" font-family="monospace" font-size="15">PUBLIC SNAPSHOT / SOURCE FIRST / NO TRACKING</text>
+</svg>
