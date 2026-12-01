@@ -1,0 +1,69 @@
+.cta-heading {
+  max-width: 720px;
+  margin-bottom: 24px;
+}
+
+.cta-heading p:last-child {
+  color: var(--muted);
+}
+
+.cta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 16px;
+}
+
+.cta-tile {
+  display: block;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  transition:
+    transform 160ms ease,
+    border-color 160ms ease;
+}
+
+.cta-tile img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 12 / 5;
+}
+
+.cta-caption {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 18px;
+}
+
+.cta-caption > span:last-child {
+  color: var(--accent);
+}
+
+.cta-tile:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+}
+
+@media (hover: hover) {
+  .cta-tile:hover {
+    transform: translateY(-3px);
+    border-color: var(--accent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cta-tile {
+    transition: none;
+  }
+
+  .cta-tile:hover {
+    transform: none;
+  }
+}

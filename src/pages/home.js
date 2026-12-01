@@ -1,3 +1,4 @@
+import { ctaAtlas } from "../components/cta.js";
 import { featuredProject } from "../components/projects.js";
 import { layout } from "../components/layout.js";
 import { icon } from "../components/icons.js";
@@ -97,6 +98,7 @@ export function home({ projects, snapshot }) {
         >
       </div>
     </div>
+    ${ctaAtlas()}
     <section class="container section" id="work">
       ${sectionHeading("01", "work", "Built to be explored.", "A selection of public projects across interactive worlds, interfaces, and AI.", `<a class="text-link" href="#projects">${t("work.all", "All projects")}${icon("arrow")}</a>`)}
       <div class="featured-grid">

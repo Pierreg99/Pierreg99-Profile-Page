@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-labelledby="title desc">
+  <title id="title">Language Dashboard</title><desc id="desc">Public language distribution</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#08111f"/><stop offset="1" stop-color="#101c2e"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#7de9ff" stop-opacity=".24"/><stop offset="1" stop-color="#7de9ff" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#30455b" stroke-opacity=".33"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="478" height="198" rx="18" fill="url(#bg)" stroke="#486078"/>
+  <rect x="14" y="14" width="452" height="172" rx="12" fill="url(#grid)"/>
+  <circle cx="388" cy="96" r="95" fill="url(#halo)"/>
+  <g stroke="#7de9ff" fill="none">
+    <circle cx="388" cy="96" r="55" opacity=".45" stroke-dasharray="3 7"/>
+    <circle cx="388" cy="96" r="44" opacity=".5"/>
+    <path d="M388 34V42M388 150V158M326 96H334M442 96H450" opacity=".7"/>
+    <path d="M-9-24L-33 0-9 24M9-24L33 0 9 24M5-30L-5 30" transform="translate(388 96)" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M22 18H90M458 182H390" stroke-width="3"/>
+  </g>
+  <g font-family="system-ui,Arial,sans-serif">
+    <text x="26" y="44" fill="#7de9ff" font-size="12" font-weight="700" letter-spacing="2">CRYO / 08 · FUSION</text>
+    <text x="26" y="91" fill="#f3f8ff" font-size="25" font-weight="700">Language Dashboard</text>
+    <text x="26" y="115" fill="#b9c9dd" font-size="13">Public language distribution</text>
+    <rect x="26" y="139" width="164" height="35" rx="8" fill="#7de9ff"/>
+    <text x="40" y="162" fill="#08111f" font-size="13" font-weight="800" letter-spacing=".8">OPEN / ÖFFNEN</text>
+    <path d="M163 156H178M172 150L178 156 172 162" fill="none" stroke="#08111f" stroke-width="2" stroke-linecap="round"/>
+  </g>
+</svg>
