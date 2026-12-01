@@ -21,6 +21,28 @@
 
 ---
 
+## CRYO Ultra Fusion · Command Center
+
+<table>
+<tr><td width="55%" valign="top">
+
+### Discover the entire ecosystem
+
+A dedicated, responsive workspace built from the same public inventory as the main portfolio. Search by project, scope and domain; compare repository facts side by side.
+
+**DE:** Projektkatalog, Domänenkarte, Vergleichsansicht und nachvollziehbare öffentliche Kennzahlen.
+
+[**Launch Command Center →**](https://pierreg99.github.io/Pierreg99-Profile-Page/command-center/) · [DE](./docs/de/ULTRA-FUSION-DE.md) · [EN](./docs/en/ULTRA-FUSION-EN.md)
+
+</td><td valign="top">
+
+<img src="./assets/command-center.svg" alt="CRYO Command Center: discover, compare, verify" width="100%">
+
+</td></tr>
+</table>
+
+> Snapshot-based, not a live monitoring service. The new route becomes public after merge and successful Pages deployment.
+
 ## Explore
 
 | Discover | Understand | Verify |
