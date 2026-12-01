@@ -21,6 +21,38 @@
 
 ---
 
+## CRYO ULTRA FUSION · Hypervisual Access Grid
+
+**12 portals · 4 mission layers · one CRYO ecosystem**
+
+**DE:** Wähle eine Kachel für direkten Zugriff auf Projekte, Technologie, Forschung und Quellcode.  
+**EN:** Choose a tile to jump directly to the portfolio, project intelligence or public evidence.
+
+<table>
+<tr>
+<td width="33%" align="center"><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/command-center/index.html"><img src="./assets/cta/command.svg" alt="Command Center — Explore public projects" width="100%"></a><br><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/command-center/index.html"><strong>Command Center / Kommandozentrale</strong></a></td>
+<td width="33%" align="center"><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/index.html#projects"><img src="./assets/cta/catalog.svg" alt="Project Catalog — Search the ecosystem" width="100%"></a><br><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/index.html#projects"><strong>Project Catalog / Projektkatalog</strong></a></td>
+<td width="33%" align="center"><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/command-center/index.html#command-compare-title"><img src="./assets/cta/compare.svg" alt="Compare Projects — Compare repository facts" width="100%"></a><br><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/command-center/index.html#command-compare-title"><strong>Compare Projects / Projektvergleich</strong></a></td>
+</tr>
+<tr>
+<td width="33%" align="center"><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/index.html#work"><img src="./assets/cta/showcase.svg" alt="Featured Work — Discover selected work" width="100%"></a><br><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/index.html#work"><strong>Featured Work / Projekt-Highlights</strong></a></td>
+<td width="33%" align="center"><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/index.html#stack"><img src="./assets/cta/stack.svg" alt="Technology Atlas — Explore the technology stack" width="100%"></a><br><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/index.html#stack"><strong>Technology Atlas / Technologie-Atlas</strong></a></td>
+<td width="33%" align="center"><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/docs/animation-gallery.html"><img src="./assets/cta/visual.svg" alt="Visual Laboratory — Motion and visual studies" width="100%"></a><br><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/docs/animation-gallery.html"><strong>Visual Laboratory / Visuelles Labor</strong></a></td>
+</tr>
+<tr>
+<td width="33%" align="center"><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/dashboard/index.html"><img src="./assets/cta/research.svg" alt="Research Archive — Inspect historical research" width="100%"></a><br><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/dashboard/index.html"><strong>Research Archive / Forschungsarchiv</strong></a></td>
+<td width="33%" align="center"><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/docs/public-language-dashboard.html"><img src="./assets/cta/languages.svg" alt="Language Dashboard — Public language distribution" width="100%"></a><br><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/docs/public-language-dashboard.html"><strong>Language Dashboard / Sprach-Dashboard</strong></a></td>
+<td width="33%" align="center"><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/docs/index.html"><img src="./assets/cta/docs.svg" alt="Documentation — Read the project library" width="100%"></a><br><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/docs/index.html"><strong>Documentation / Dokumentation</strong></a></td>
+</tr>
+<tr>
+<td width="33%" align="center"><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/reports/daily/index.html"><img src="./assets/cta/reports.svg" alt="Evidence Reports — Review dated reports" width="100%"></a><br><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/reports/daily/index.html"><strong>Evidence Reports / Nachweisberichte</strong></a></td>
+<td width="33%" align="center"><a href="https://github.com/Pierreg99"><img src="./assets/cta/source.svg" alt="GitHub Source — Explore public repositories" width="100%"></a><br><a href="https://github.com/Pierreg99"><strong>GitHub Source / GitHub-Quellcode</strong></a></td>
+<td width="33%" align="center"><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/index.html#connect"><img src="./assets/cta/connect.svg" alt="Connect — Find CRYO online" width="100%"></a><br><a href="https://pierreg99.github.io/Pierreg99-Profile-Page/index.html#connect"><strong>Connect / Kontakt</strong></a></td>
+</tr>
+</table>
+
+[Live navigation atlas](https://pierreg99.github.io/Pierreg99-Profile-Page/#cta-atlas) · [CTA design specification](./docs/en/CTA-ATLAS-EN.md)
+
 ## CRYO Ultra Fusion · Command Center
 
 <table>
